@@ -52,7 +52,7 @@ test('keyboard canvas modes and part editing retain focus at narrow reflow width
   await page.keyboard.press('End');
   await page.keyboard.type(' reverse');
   await page.keyboard.press('Shift+Tab');
-  await expect(page.locator('.support-button')).toBeFocused();
+  await expect(page.getByRole('button', { name: 'Save project', exact: true })).toBeFocused();
   const width = page.getByRole('spinbutton', { name: 'Shelf width', exact: true });
   await tabTo(page, width);
   await page.keyboard.press('Control+A');

@@ -2,6 +2,10 @@
 
 Changes describe source versions. A version heading does not imply that a hosted service, binary release or package has been published.
 
+## Unreleased
+
+- Link the app back to the Selimoglu studio and keep one support link, in the footer.
+
 ## 0.1.0
 
 Initial browser-local application:
