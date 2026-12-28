@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cutonce-five.vercel.app/sitemap.xml
+Sitemap: https://cutonce.selimoglu.org/sitemap.xml
