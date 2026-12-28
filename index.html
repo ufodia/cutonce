@@ -3,14 +3,71 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="description" content="Give offcuts another life. Open source, built by ufodia." />
+    <title>CutOnce: Fit Parts on an Irregular Offcut</title>
+    <meta
+      name="description"
+      content="Fit rectangular parts onto an irregular wood or metal offcut. Mark damaged areas, set the saw cut and print a full-size template. Free, runs in your browser."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Selimoglu Idea Foundry" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="CutOnce: Fit Parts on an Irregular Offcut" />
+    <meta
+      property="og:description"
+      content="Fit rectangular parts onto an irregular wood or metal offcut. Mark damaged areas, set the saw cut and print a full-size template. Free, runs in your browser."
+    />
+    <meta property="og:url" content="https://cutonce.selimoglu.org/" />
+    <meta property="og:image" content="https://cutonce.selimoglu.org/social-card.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="CutOnce: the tool with its example open" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://cutonce.selimoglu.org/#site",
+            "name": "CutOnce",
+            "url": "https://cutonce.selimoglu.org/",
+            "publisher": { "@id": "https://selimoglu.org/#atelier" }
+          },
+          {
+            "@type": "WebApplication",
+            "@id": "https://selimoglu.org/cutonce/#app",
+            "name": "CutOnce",
+            "url": "https://cutonce.selimoglu.org/",
+            "description": "CutOnce is a free, open-source browser tool that fits rectangular pieces onto an irregular offcut of wood, metal or any other sheet. It keeps clear of the areas you mark as damaged and leaves room for the saw cut.",
+            "inLanguage": "en",
+            "applicationCategory": "DesignApplication",
+            "operatingSystem": "Any, in a web browser",
+            "browserRequirements": "JavaScript",
+            "isAccessibleForFree": true,
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+            "license": "https://github.com/ufodia/cutonce/blob/main/LICENSE",
+            "screenshot": "https://selimoglu.org/assets/products/cutonce.webp",
+            "subjectOf": { "@type": "WebPage", "url": "https://selimoglu.org/cutonce/" },
+            "sameAs": ["https://github.com/ufodia/cutonce"],
+            "author": {
+              "@type": "Person",
+              "@id": "https://selimoglu.org/#founder",
+              "name": "Yusuf Selimoğlu",
+              "url": "https://selimoglu.org/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "@id": "https://selimoglu.org/#atelier",
+              "name": "Selimoglu Idea Foundry",
+              "url": "https://selimoglu.org/"
+            }
+          }
+        ]
+      }
+    </script>
     <meta name="theme-color" content="#163d2d" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>CutOnce — Give offcuts another life.</title>
     <link rel="canonical" href="https://cutonce.selimoglu.org/" />
-    <meta property="og:image" content="https://cutonce.selimoglu.org/social-preview.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://cutonce.selimoglu.org/social-preview.png" />
   </head>
   <body>
     <nav class="foundry-bar" aria-label="Selimoglu Idea Foundry">
@@ -29,11 +86,76 @@
             d="M79 4C80 16 84 21 95 22C84 23 80 27 79 40C77 27 74 23 62 22C74 21 77 16 79 4Z"
           /></svg
         >Selimoglu</a
-      ><a href="https://selimoglu.org/#project-cut"
+      ><a href="https://selimoglu.org/cutonce/"
         ><span aria-hidden="true">←</span> Back to the studio</a
       >
     </nav>
-    <div id="app"></div>
+    <div id="app">
+      <div class="foundry-start">
+        <h1>Fit your parts on an irregular offcut</h1>
+        <p>
+          Fit rectangular parts onto an irregular wood or metal offcut. Mark damaged areas, set the
+          saw cut and print a full-size template. Free, runs in your browser.
+        </p>
+        <noscript
+          ><p>
+            This tool needs JavaScript. You can still read
+            <a href="https://selimoglu.org/cutonce/">How CutOnce works</a>
+          </p></noscript
+        >
+      </div>
+    </div>
+    <aside class="foundry-about" aria-labelledby="foundry-about-title">
+      <div>
+        <div>
+          <h2 id="foundry-about-title">About CutOnce</h2>
+          <p>
+            CutOnce is a free, open-source browser tool that fits rectangular pieces onto an
+            irregular offcut of wood, metal or any other sheet. It keeps clear of the areas you mark
+            as damaged and leaves room for the saw cut.
+          </p>
+          <dl>
+            <div>
+              <dt>Takes</dt>
+              <dd>A photo up to 8 MB or typed coordinates</dd>
+            </div>
+            <div>
+              <dt>Gives back</dt>
+              <dd>SVG, A4 pages at full size, project file</dd>
+            </div>
+            <div>
+              <dt>Runs in</dt>
+              <dd>Your browser, no account</dd>
+            </div>
+            <div>
+              <dt>Price</dt>
+              <dd>Free, MIT licence</dd>
+            </div>
+          </dl>
+        </div>
+        <div>
+          <h3>What it leaves to you</h3>
+          <ul>
+            <li>
+              It looks for a good layout and stops after a set amount of work. A better one may
+              exist.
+            </li>
+            <li>The pieces are rectangles. Curved pieces are not supported.</li>
+            <li>
+              A photo taken at an angle distorts the sizes. Measure the real sheet before you cut.
+            </li>
+            <li>It does not choose a safe cutting order and does not write G-code.</li>
+          </ul>
+          <p>The photo and the project stay in your browser. Nothing is uploaded.</p>
+        </div>
+        <nav aria-label="About CutOnce">
+          <a href="https://selimoglu.org/cutonce/">How CutOnce works</a
+          ><a href="https://github.com/ufodia/cutonce">Source code</a
+          ><a href="https://selimoglu.org/#work">All 11 tools</a
+          ><a href="https://selimoglu.org/tr/cutonce/" hreflang="tr" lang="tr">Türkçe</a>
+        </nav>
+      </div>
+    </aside>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
